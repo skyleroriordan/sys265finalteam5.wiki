@@ -1,0 +1,3 @@
+Welcome to the sys265finalteam5 wiki!
+
+The goal of this project is to build a medium-sized enterprise from scratch. In our environment, we have a firewall (fw1), two domain controllers running redundant ADDS (dc1 and dc2), a management server (mgmt01), two distributed file systems (dfs1, and dfs2), two DCHP servers(dhcp1 and dchp2), a system for docker (docker), an ubuntu system managing ansible and the network (mgmt2), two workstations (w1 and w2), and a centos box called util.
