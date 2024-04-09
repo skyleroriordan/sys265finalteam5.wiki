@@ -1,16 +1,34 @@
 # Firewall
-First, make sure there are two network adapters one for LAN and one for WAN. Start up pfsense and set em0 to WAN and em1 to LAN. LAN was set to 172.16.1.2 and WAN was set 172.16.1.127. 
+Made sure there were two network adapters, one for `LAN` and one for `WAN`. Started up pfsense and set `em0` to `WAN` and `em1` to `LAN`. `LAN' was set to `172.16.1.2` and `WAN` was set `172.16.1.127`. 
 
 ***
 # Workstations
-Now turn on w1 and change the network adapter settings to LAN. Set the IP to 172.16.1.100, the subnet to 255.255.255.0, and the gateway and DNS to 172.16.1.2. 
+Turned on `w1`and changed the network adapter settings to LAN. Set the IP to `172.16.1.100`, the subnet to `255.255.255.0`, and the gateway and DNS to `172.16.1.2`. 
 
-Repeat for w2 but set the IP to 172.16.1.101. 
+Repeated for `w2` but set the IP to `172.16.1.101`. 
 
 ***
 # Firewall Continued
-On w1 type 172.16.1.2 into the search bar. Log into pfsense as admin. Set hostname to fw1. Set the domain to team5.local. primary DNS was set to 8.8.8.8 and RFC1918 Private Networks were allowed. 
+On w1 typed `172.16.1.2` into the search bar. Logged into pfsense as admin. Set hostname to `fw1`. Set the domain to `team5.local`. primary DNS was set to `8.8.8.8 `and RFC1918 Private Networks were allowed. 
 
 ***
-#DC1
-Turn on and change network adapter settings to LAN. Type 
+# DC1 
+Turned and changed network adapter settings to `LAN`. Typed `sconfig `and set the hostname to `dc1`. 
+
+Then restart and enter network settings and set IP to `172.16.1.12`, the subnet to `255.255.255.0`, and the gateway to `172.16.1.2`.
+
+After exiting to the command line evoked `powershell `and typed `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
+and then `Install-ADDSForest -DomainName team5.local`
+
+***
+
+# DC2
+Set the adapter to `LAN`; set the hostname to `dc2`; and using sconfig set IP to `172.16.1.13`, the subnet to `255.255.255.0` and the gateway to `172.16.1.2`.
+
+***
+# MGMT01
+Changed network adapter to `LAN'. After powering on set the hostname to 'mgmt01'. 
+
+After rebooting, changed the adapter settings. IP was set to `172.16.1.14`, subnet `255.255.255.0`, gateway to `172.16.1.2`, and Primary DNS to `172.16.1.12`.
+
+Started server manager and went to add roles and features and added the `DNS Management tools` feature to `mgmt01`. Then added  
