@@ -41,12 +41,11 @@ Using `Active Directory Users and Computers` added user `team5 `and domain admin
 
 ***
 # Back to w1 and w2
-Set primary DNS to 172.16.1.12 and alternate `DNS` to `172.16.1.13`.
+Set primary DNS to `172.16.1.12` and alternate `DNS` to `172.16.1.13`.
 Domain join to `team5.local'.
 
 ***
 # Back to mgmt01
-Using DNS Manager, add A records and PTR records for fw1, dc1, dc2, w1, and w2.
-***
+Using `DNS Manager`, add A records and PTR records for `fw1`, `dc1`, `dc2`, `w1`, and `w2`.
 
 
