@@ -31,4 +31,6 @@ Changed network adapter to `LAN'. After powering on set the hostname to 'mgmt01'
 
 After rebooting, changed the adapter settings. IP was set to `172.16.1.14`, subnet `255.255.255.0`, gateway to `172.16.1.2`, and Primary DNS to `172.16.1.12`.
 
-Started server manager and went to add roles and features and added the `DNS Management tools` feature to `mgmt01`. Then added  
+Started server manager and went to add roles and features and added the `DNS Management tools` and 'Remote Server Administration Tools' features to `mgmt01`. Then went to add servers and added `dc1` and `dc2'. Went to add roles and features and selected `dc2`. Added the `DNS server role', `DNS server tools`, `ADDS services`, `DNS services`, and `global catalog services`. 
+
+
