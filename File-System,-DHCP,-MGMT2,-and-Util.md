@@ -1,5 +1,9 @@
 # DHCP1 and DHCP2
-On both systems used nmtui to set the hostnames, gateway to 172.16.1.2, the dns servers to 172.16.1.12 and 172.16.1.13, and the serch domain to team5.local. Set DHCP1's IP to 172.16.1.10 and DHCP2's to 172.16.1.11.
+On both systems used `nmtui` to set the hostnames, gateway to `172.16.1.2`, the DNS servers to `172.16.1.12`and `172.16.1.13`, and the search domain to team5.local. Set DHCP1's IP to `172.16.1.10`and DHCP2's to` 172.16.1.11`.
+
+To install the dhcp servers I used `sudo yum install dhcp`, and then `systemctl enable dhcpd`. 
+
+Used firewall-cmd --permanent 
 
 
 
