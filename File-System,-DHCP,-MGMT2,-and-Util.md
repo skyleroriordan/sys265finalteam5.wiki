@@ -9,15 +9,13 @@ used these to config the firewall for DHCP: `firewall-cmd --permanent firewall-c
 
 ***
 
-
 Then on DHCP1 edited the config file /etc/dhcp/dhcpd.conf
 
 ![image](https://github.com/skyleroriordan/sys265finalteam5/assets/113953398/52bc85ce-a700-45b0-acb3-022fde8becb0)
 
 ***
-
-
 Then on DHCP2 edit the file to like so
+
 ![image](https://github.com/skyleroriordan/sys265finalteam5/assets/113953398/3716d85d-5d41-45c5-8b7c-9a3a79ce527d)
 
 Then on both DHCP1 and DHCP2 use `systemctl start dhcpd`
