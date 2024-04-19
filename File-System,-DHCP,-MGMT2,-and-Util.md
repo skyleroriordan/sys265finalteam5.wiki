@@ -1,16 +1,33 @@
 # DHCP1 and DHCP2
-On both systems used `nmtui` to set the hostnames, gateway to `172.16.1.2`, the DNS servers to `172.16.1.12`and `172.16.1.13`, and the search domain to team5.local. Set DHCP1's IP to `172.16.1.10`and DHCP2's to` 172.16.1.11`.
+On both systems used `nmtui` to set the hostnames, gateway to `172.16.1.2`, the DNS servers to `172.16.1.12`and `172.16.1.13`, and the search domain to team5.local. 
+
+Set DHCP1's IP to `172.16.1.10`and DHCP2's to` 172.16.1.11`.
 
 To install the dhcp servers I used `sudo yum install dhcp`, and then `systemctl enable dhcpd`. 
 
-Used firewall-cmd --permanent 
+used these to config the firewall for DHCP: `firewall-cmd --permanent firewall-cmd --add-service=dhcp`, `firewall-cmd --add-port=847/tcp --permanent`, `firewall-cmd --add-port=647/tcp --permanent` and `firewall-cmd --reload`
+
+***
+
+
+Then on DHCP1 edited the config file /etc/dhcp/dhcpd.conf
+
+![image](https://github.com/skyleroriordan/sys265finalteam5/assets/113953398/52bc85ce-a700-45b0-acb3-022fde8becb0)
+
+***
+
+
+Then on DHCP2 edit the file to like so
+![image](https://github.com/skyleroriordan/sys265finalteam5/assets/113953398/3716d85d-5d41-45c5-8b7c-9a3a79ce527d)
+
+Then on both DHCP1 and DHCP2 use `systemctl start dhcpd`
 
 
 
-### File System 1
+#  File System 1
 Pass: `Test12345!`
 
-### MGMT2
+# MGMT2
 Setup info:
 
 ![image](https://github.com/skyleroriordan/sys265finalteam5/assets/112408779/a681df7f-d98e-45d8-9aec-e4d6266f6e0d)
@@ -19,10 +36,9 @@ Steps taken to join to domain: `sudo apt install sssd sssd-tools libnss-sss libp
 
 `sudo realm join team5.local`
 
-### Util
+# Util
 
-
-### Docker
+# Docker
 Setup info:
 
 ![image](https://github.com/skyleroriordan/sys265finalteam5/assets/112408779/ec7fe56c-24f3-4bde-8149-267175f42939)
