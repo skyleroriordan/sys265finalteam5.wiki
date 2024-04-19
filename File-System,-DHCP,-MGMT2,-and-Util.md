@@ -38,11 +38,11 @@ added a user `deployer `and added to the sudo/wheel group on mgmt02 dhcp1, and d
 
 On mgmt02 used the following to create a ssh key to send to dhcp1 and dhcp2.
 
-`ssh-keygen
-ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@dhcp1
-ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@dhcp2
-eval $(ssh-agent)
-ssh-add -t 14400`
+`ssh-keygen`
+`ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@dhcp1`
+`ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@dhcp2`
+`eval $(ssh-agent)`
+`ssh-add -t 14400`
 
 
 # Util
