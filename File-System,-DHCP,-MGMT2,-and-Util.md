@@ -21,10 +21,6 @@ Then on DHCP2 edit the file to like so
 Then on both DHCP1 and DHCP2 use `systemctl start dhcpd`
 
 
-
-#  File System 1
-Pass: `Test12345!`
-
 # MGMT2
 Setup info:
 
@@ -34,11 +30,29 @@ Steps taken to join to domain: `sudo apt install sssd sssd-tools libnss-sss libp
 
 `sudo realm join team5.local`
 
+Installed ansible `sudo apt install ansible sshpass python3-paramiko `
+
+### Passwordless login on dhcp1 and dhcp2
+
+added a user `deployer `and added to the sudo/wheel group on mgmt02 dhcp1, and dhcp2.
+
+On mgmt02 used the following to create a ssh key to send to dhcp1 and dhcp2.
+
+`ssh-keygen
+ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@dhcp1
+ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@dhcp2
+eval $(ssh-agent)
+ssh-add -t 14400`
+
+
 # Util
 
 # Docker
 Setup info:
 
 ![image](https://github.com/skyleroriordan/sys265finalteam5/assets/112408779/ec7fe56c-24f3-4bde-8149-267175f42939)
+
+#  File System 1
+Pass: `Test12345!`
 
 
