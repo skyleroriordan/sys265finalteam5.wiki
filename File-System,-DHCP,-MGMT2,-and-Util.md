@@ -45,15 +45,3 @@ On mgmt02 used the following to create a ssh key to send to dhcp1 and dhcp2.
 `ssh-add -t 14400`
 
 Installed ansible on util, dhcp1 and dhcp2 using `yum install python3-pip` and `pip3 install --upgrade pip` and then `pip3 install ansible`.
-
-# Util
-
-# Docker
-Setup info:
-
-![image](https://github.com/skyleroriordan/sys265finalteam5/assets/112408779/ec7fe56c-24f3-4bde-8149-267175f42939)
-
-#  File System 1
-Pass: `Test12345!`
-
-
