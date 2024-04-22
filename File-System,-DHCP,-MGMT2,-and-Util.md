@@ -32,6 +32,16 @@ Steps taken to join to domain: `sudo apt install sssd sssd-tools libnss-sss libp
 
 Installed ansible `sudo apt install ansible sshpass python3-paramiko `
 
+### Util 
+network configs:
+
+![image](https://github.com/skyleroriordan/sys265finalteam5/assets/113953398/ea64d457-0a94-47c0-bd8e-a231ff9564e0)
+
+To join util to domain used:  `sudo apt install sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob- mkhomedir packagekit`
+
+`sudo realm join team5.local`
+
+
 ### Passwordless login on dhcp1, dhcp2, and util
 
 added a user `deployer `and added to the sudo/wheel group on mgmt02, dhcp1, dhcp2 and util.
