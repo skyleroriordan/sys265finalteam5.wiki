@@ -1,2 +1,7 @@
-# Firewall
-Made sure there were two network adapters, one for `LAN` and one for `WAN`. Started up pfsense and set `em0` to `WAN` and `em1` to `LAN`. `LAN' was set to `172.16.1.2` and `WAN` was set `172.16.1.127`. 
+Hostname: FW1
+
+PFSense Firewall between SYS265-WAN and LAN
+
+WAN is on 10.0.17.127
+
+LAN is on 172.16.1.2
