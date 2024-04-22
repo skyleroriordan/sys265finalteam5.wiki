@@ -1,1 +1,2 @@
-q
+# Firewall
+Made sure there were two network adapters, one for `LAN` and one for `WAN`. Started up pfsense and set `em0` to `WAN` and `em1` to `LAN`. `LAN' was set to `172.16.1.2` and `WAN` was set `172.16.1.127`. 
