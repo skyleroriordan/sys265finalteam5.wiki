@@ -11,7 +11,7 @@ Used sconfig to set hostnames. Restarted then set IP to `172.16.1.20 `for dfs1 a
 
 To allow ping requests had to run: `netsh advfirewall firewall add rule name="ICMP Allow incoming V4 echo request" protocol="icmpv4:8,any" dir=in action=allow`
 
-On mgmt01added DNS records (A and PTR) and then added the servers in server manager. Added DFS Management Tools on mgmt01. Added DFS Replication server role to dfs1 & dfs2.
+On mgmt01added DNS records (A and PTR) and then added the servers in server manager. Added DFS Management Tools on mgmt01. Added DFS Replication server and DFS namespaces role to dfs1 & dfs2.
  
 
 
