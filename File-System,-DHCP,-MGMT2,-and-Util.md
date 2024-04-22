@@ -32,15 +32,16 @@ Steps taken to join to domain: `sudo apt install sssd sssd-tools libnss-sss libp
 
 Installed ansible `sudo apt install ansible sshpass python3-paramiko `
 
-### Passwordless login on dhcp1 and dhcp2
+### Passwordless login on dhcp1, dhcp2, and util
 
-added a user `deployer `and added to the sudo/wheel group on mgmt02 dhcp1, and dhcp2.
+added a user `deployer `and added to the sudo/wheel group on mgmt02, dhcp1, dhcp2 and util.
 
-On mgmt02 used the following to create a ssh key to send to dhcp1 and dhcp2.
+On mgmt02 used the following to create a ssh key to send to dhcp1, dhcp2 and util.
 
 `ssh-keygen`
 `ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@dhcp1`
 `ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@dhcp2`
+`ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@util`
 `eval $(ssh-agent)`
 `ssh-add -t 14400`
 
