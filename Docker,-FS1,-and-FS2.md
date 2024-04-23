@@ -5,6 +5,21 @@ Setup info:
 
 ![image](https://github.com/skyleroriordan/sys265finalteam5/assets/112408779/ec7fe56c-24f3-4bde-8149-267175f42939)
 
+### To set up the docker service
+
+Installed prereqs: `sudo apt install apt-transport-https ca-certificates curl software-properties-common`
+
+Added docker keys: `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
+
+Added the docker repo: `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable"`
+
+Installed docker using: `sudo apt update` `apt-cache policy docker-ce` `sudo apt install docker-ce`
+
+Installed docker-compose: `sudo curl -L "https://github.com/docker/compose/releases/download/v2.5.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose` `sudo chmod +x /usr/local/bin/docker-compose`
+
+
+
+
 # dfs1 & dfs2
 
 Used sconfig to set hostnames. Restarted then set IP to `172.16.1.20 `for dfs1 and `172.16.1.25 `for dfs2. Set gateway, DNS servers and joined team5.local.
