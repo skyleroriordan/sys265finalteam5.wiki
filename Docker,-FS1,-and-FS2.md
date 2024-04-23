@@ -13,6 +13,9 @@ To allow ping requests had to run: `netsh advfirewall firewall add rule name="IC
 
 On mgmt01added DNS records (A and PTR) and then added the servers in server manager. Added DFS Management Tools on mgmt01. Added DFS Replication server and DFS namespaces role to dfs1 & dfs2.
  
+Created a new share on dfs1 and one on dfs2 by using computer management then new share. Created a folder on each. 
+
+Using the DFS Manegemnt tool created a new namespace on mgmt01 called dfshare. Made a new folder on the the namespace and added the shares from dfs1 & dfs2. This prompted me to create replication group. Added dfs1 & dfs2 to it with dfs1 being the primary. 
 
 
 
