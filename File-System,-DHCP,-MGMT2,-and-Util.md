@@ -14,7 +14,7 @@ Then on DHCP1 edited the [config file](https://github.com/skyleroriordan/sys265f
 ![image](https://github.com/skyleroriordan/sys265finalteam5/assets/113953398/52bc85ce-a700-45b0-acb3-022fde8becb0)
 
 ***
-Then on DHCP2 edit the file to like so
+Then on DHCP2 edit [the file](https://github.com/skyleroriordan/sys265finalteam5/blob/main/dhcp2configfile) to like so
 
 ![image](https://github.com/skyleroriordan/sys265finalteam5/assets/113953398/3716d85d-5d41-45c5-8b7c-9a3a79ce527d)
 
