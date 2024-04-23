@@ -9,7 +9,7 @@ used these to config the firewall for DHCP: `firewall-cmd --permanent firewall-c
 
 ***
 
-Then on DHCP1 edited the config file /etc/dhcp/dhcpd.conf
+Then on DHCP1 edited the [config file](https://github.com/skyleroriordan/sys265finalteam5/blob/main/dhcp1configfile) /etc/dhcp/dhcpd.conf
 
 ![image](https://github.com/skyleroriordan/sys265finalteam5/assets/113953398/52bc85ce-a700-45b0-acb3-022fde8becb0)
 
