@@ -25,11 +25,9 @@ Created volume for nginx to run in: `docker volume create nginx-data`
 
 Ran Container: `docker run -d --name nginx-team5 -p 80:80 =v nginx-data:/usr/share/nginx/html nginx`
 
-Customized the HTML File:
+Customized the [HTML File:](https://github.com/skyleroriordan/sys265finalteam5/blob/main/dockernginx)
 
 ![image](https://github.com/skyleroriordan/sys265finalteam5/assets/113953398/7d27a080-dd79-4cf5-bba4-289927af8d76)
-
-
 
 
 
