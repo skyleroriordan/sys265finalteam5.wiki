@@ -17,3 +17,7 @@ The goal of this project is to build a medium-sized enterprise from scratch. In 
 | dhcp1 | 172.16.1.10 | Primary DHCP | 
 | dhcp2 | 172.16.1.11 | Secondary DHCP |
 | mgmt02 | 172.16.1.18 | Ansible |
+
+### Domain
+![image](https://github.com/skyleroriordan/sys265finalteam5/assets/113953398/e8d45d30-f140-44d0-83c8-b48f598db8c8)
+
