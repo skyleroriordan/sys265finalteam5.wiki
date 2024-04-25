@@ -43,11 +43,16 @@ To join util to domain used:  `sudo apt install sssd sssd-tools libnss-sss libpa
 
 ### Downloading Nmap onto Util
 
+Prior to nmap installation, we needed to make a proper inventory file, which looks like:
+
+![image](https://github.com/skyleroriordan/sys265finalteam5/assets/112408779/fe0ee40a-4515-48b5-ae44-f47fb8789b57)
+
+
 ![image](https://github.com/skyleroriordan/sys265finalteam5/assets/112408779/e10d441c-766c-4199-b53e-80456127a81f)
 
 First the nmap playbook was created, which is what will allow me to download nmap onto util from ansible.
 
-Next, all we needed to do was run `ansible-playbook -i inventory.txt install_packages/nmap.yml
+Next, all we needed to do was run `ansible-playbook -i inventory.txt install_packages/nmap.yml` 
 
 
 ### Passwordless login on dhcp1, dhcp2, and util
