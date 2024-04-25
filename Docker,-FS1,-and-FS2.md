@@ -1,5 +1,3 @@
-# Util
-
 # Docker
 [Setup info:](https://github.com/skyleroriordan/sys265finalteam5/blob/main/dockerconfig)
 
