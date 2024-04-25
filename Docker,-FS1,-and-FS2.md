@@ -44,7 +44,9 @@ Created a new share on `dfs1` and one on `dfs2` by using computer management the
 Using the `DFS Management` tool created a new namespace on `mgmt01` called `dfshare`. Made a new folder on the namespace and added the shares from `dfs1` & `dfs2`. This prompted me to create a replication group. Added `dfs1` & `dfs2 `to it with `dfs1 `being the primary. 
 
 ## GPO 
-Created a new OU called `workstations` and put `w1` and `w2` In it. Using `Group Policy Manager` created a new GPO in the OU called `workstation polices`. Edited the GPO to allow for remote desktop by enabling the rule: `Allow users to connect remotely using Remote Desktop Service`
+Created a new OU called `workstations` and put `w1` and `w2` In it. Using `Group Policy Manager` created a new GPO in the OU called `workstation policies`. Edited the GPO to allow for remote desktop by enabling the rule: `Allow users to connect remotely using Remote Desktop Service`
 
-To make the policy move user profiles and home directories to the dfs share, I edited the GPO `workstation polices` and edited the rule `Set user home folder` to be the dfs share. I also edited the rule `Set the roaming profile path for all users logging into this computer` to go to the dfs share
+To make the policy move user profiles and home directories to the dfs share, I edited the GPO `workstation policies` and edited the rule `Set user home folder` to be the dfs share. I also edited the rule `Set the roaming profile path for all users logging into this computer` to go to the dfs share.
+
+To make a policy that applies corporate wallpaper to `w1`, `w2`, and `mgmt01` I first made an OU containing `mgmt01` and moved the OU called `workstations` into it. Then I created a GPO called `Wallpaper`. I then edited it and found the rule `Desktop Wallpaper` I specified the path to a jpg file stored on the dfsshare. 
 
