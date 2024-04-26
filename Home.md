@@ -11,7 +11,7 @@ The goal of this project is to build a medium-sized enterprise from scratch. In 
 | w1 | 172.16.1.x | Workstation 1 |
 | w2 | 172.16.1.x | Workstation 2 |
 | docker| 172.16.1.5 | Docker |
-| util | 172.16.1.15 |  |
+| util | 172.16.1.15 | nmap |
 | dfs1 | 172.16.1.20 | File Server 1 |
 | dfs2 | 172.16.1.25 | File Server 2 |
 | dhcp1 | 172.16.1.10 | Primary DHCP | 
