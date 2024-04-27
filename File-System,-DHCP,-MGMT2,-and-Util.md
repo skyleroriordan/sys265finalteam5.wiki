@@ -32,6 +32,18 @@ Steps taken to join to domain: `sudo apt install sssd sssd-tools libnss-sss libp
 
 Installed ansible `sudo apt install ansible sshpass python3-paramiko `
 
+To make a Linux user, I used this playbook:
+
+![image](https://github.com/skyleroriordan/sys265finalteam5/assets/112408779/ecadb01e-38be-40d6-906b-cb7e1550e961)
+
+The password needed to be hashed in order for the command to work, so I made a hash of the password that I wanted on the user. 
+
+The command that I ran to run the playbook was:
+`ansible-playbook -i inventory.txt linux_user/linux_user.yml` which returned this:
+
+![image](https://github.com/skyleroriordan/sys265finalteam5/assets/112408779/4d8a03e3-d527-4c0f-8835-0138927781eb)
+
+Mind you, this is post running it for the first time, so the changed=0 is not accurate to the first run.
 ### Util 
 network configs:
 
