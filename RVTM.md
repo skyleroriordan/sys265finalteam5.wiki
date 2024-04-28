@@ -8,7 +8,7 @@
 | 6 | Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements). | [6](https://drive.google.com/file/d/1Eg5ja3CzdbzmOj6uQ8lk5GQRJmmwi2l6/view?usp=drive_link)| 
 | 7 | Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!) | [7](https://drive.google.com/file/d/1Eqt1w_gStg6QhJ142LWW7oCx779Lp-2H/view?usp=drive_link)| 
 | 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [8](https://drive.google.com/file/d/17Zn6zVSwcWX3Ue_uC95L1JzLh1N2vnUD/view?usp=sharing) | 
-| 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. |[9](https://drive.google.com/file/d/1LQHnjym-HbrZePld7VU378wgbWCsaTja/view?usp=sharing) |
+| 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. |[9](https://drive.google.com/file/d/1O0xtJzAcrHlgwl4MVAXo5P_P5oxivJx5/view?usp=sharing) |
 | 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [10](https://drive.google.com/file/d/1Y1q5fldbQuBIKY26xPxu4EQef1vv-rM0/view?usp=sharing) | 
 | 11 | Use Ansible to install an apt-package. | [11](https://drive.google.com/file/d/1fKEGYgIPDrMdYpsNw_C66gCIEj8Q5sLF/view?usp=sharing) |
 | 12 | Use Ansible to install a yum package. | [12](https://drive.google.com/file/d/1j-ItqGFz-JSPGz28yBCa3gbvidrtex8g/view?usp=drive_link) |
