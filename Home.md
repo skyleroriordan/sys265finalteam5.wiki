@@ -24,4 +24,6 @@ The goal of this project is to build a medium-sized enterprise from scratch. In 
 ### Domain
 ![image](https://github.com/skyleroriordan/sys265finalteam5/assets/113953398/bc0c13e7-1dfb-4a63-ad16-655232ec2034)
 
+### Video Link
+https://drive.google.com/file/d/1oRBWj3b0jwR4Zl_nD7epVcuYsOoo_ETK/view 
 
